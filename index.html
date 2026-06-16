@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zodiac Horoscope App</title>
+    <link rel="style.css" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1>Choose Your Zodiac Sign</h1>
+
+        <select id="zodiacSelect">
+            <option value="">-- Select a sign --</option>
+            <option value="Aries">Aries</option>
+            <option value="Taurus">Taurus</option>
+            <option value="Gemini">Gemini</option>
+            <option value="Cancer">Cancer</option>
+            <option value="Leo">Leo</option>
+            <option value="Virgo">Virgo</option>
+            <option value="Libra">Libra</option>
+            <option value="Scorpio">Scorpio</option>
+            <option value="Sagittarius">Sagittarius</option>
+            <option value="Capricorn">Capricorn</option>
+            <option value="Aquarius">Aquarius</option>
+            <option value="Pisces">Pisces</option>
+        </select>
+
+        <button id="submitBtn">Submit</button>
+
+        <div id="result" class="hidden">
+            <img id="signIcon" src="" alt="">
+            <h2 id="signName"></h2>
+            <p id="dateRange"></p>
+            <p id="horoscopeText"></p>
+            <p id="luckyNumbers"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

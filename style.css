@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  background-color: #2d1b4c;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+select,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #ffcc70;
+  color: #2d1b4c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffd98f;
+}
+
+#result {
+  margin-top: 30px;
+}
+
+#signIcon {
+  width: 100px;
+  height: 100px;
+}
+
+#signName {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+#dateRange {
+  font-style: italic;
+  color: #ffdf9e;
+}
+
+#horoscopeText {
+  line-height: 1.5;
+}
+
+#luckyNumbers {
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
