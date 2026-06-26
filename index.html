@@ -4,16 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zodiac Horoscope App</title>
-    <link rel="style.css" href="style.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <div class="app">
-        <h1>Choose Your Zodiac Sign</h1>
+    <div class="card-container">
+        <h1>Zodiac Sign Form</h1>
+        <h3>Choose your zodiac sign</h3>
 
-        <select id="zodiacSelect">
-            <option value="">-- Select a sign --</option>
+        <label for="zodiac-sign">Choose your zodiac sign:</label>
+        <br>
+
+        <select id="zodiac-sign">
+            <option value="">Select a sign</option>
             <option value="Aries">Aries</option>
             <option value="Taurus">Taurus</option>
             <option value="Gemini">Gemini</option>
@@ -28,18 +33,12 @@
             <option value="Pisces">Pisces</option>
         </select>
 
-        <button id="submitBtn">Submit</button>
+        <br>
 
-        <div id="result" class="hidden">
-            <img id="signIcon" src="" alt="">
-            <h2 id="signName"></h2>
-            <p id="dateRange"></p>
-            <p id="horoscopeText"></p>
-            <p id="luckyNumbers"></p>
-        </div>
+        <button id="submit-btn" type="button">Submit</button>
+
+        <div id="horoscope-result"></div>
     </div>
-
-    <script src="script.js"></script>
 </body>
 
 </html>
